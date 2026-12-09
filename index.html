@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover memorable local tours and holiday experiences with Roamera Travels.">
+  <title>Roamera Travels | Every Journey Has a Story</title>
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Roamera Travels home">
+        <img src="images/logo.png" alt="Roamera Travels circular logo">
+        <span>ROAMERA <small>TRAVELS</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#packages">Packages</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+        <span class="cart-count" aria-live="polite">Enquiries <b id="cartCount">0</b></span>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme">☾</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">EXPLORE • DISCOVER • EXPERIENCE</p>
+        <p class="greeting" id="greeting">Welcome, explorer!</p>
+        <h1>Every journey<br><em>has a story.</em></h1>
+        <p class="hero-copy">Find new places, meet new people and make memories with Roamera Travels.</p>
+        <a class="btn btn-primary" href="#packages">Explore packages <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="intro-section section-pad" id="about">
+      <div class="container intro-grid">
+        <div>
+          <p class="eyebrow">A LITTLE ABOUT US</p>
+          <h2>Travel more.<br><em>Worry less.</em></h2>
+        </div>
+        <div class="intro-copy">
+          <p>Roamera Travels is a travel and local tours brand created for curious explorers. From refreshing weekend escapes to cultural city visits, we help you discover places and plan journeys with ease.</p>
+          <ul class="tick-list">
+            <li>Thoughtfully planned local experiences</li>
+            <li>Friendly support throughout your trip</li>
+            <li>Options for families, friends and solo explorers</li>
+            <li>Clear package details and simple enquiries</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container how-it-works">
+        <h3>How your journey begins</h3>
+        <ol>
+          <li><b>01</b><span><strong>Choose</strong><small>Find a destination you love.</small></span></li>
+          <li><b>02</b><span><strong>Enquire</strong><small>Send us your preferred dates.</small></span></li>
+          <li><b>03</b><span><strong>Explore</strong><small>Get ready to make memories.</small></span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="packages-section section-pad" id="packages">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">FIND YOUR NEXT ESCAPE</p><h2>Popular <em>journeys</em></h2></div>
+          <p>Little getaways or big adventures — choose a trip that feels like you.</p>
+        </div>
+        <div class="filter-row" id="filterRow" aria-label="Filter tour packages">
+          <button class="filter-btn active" data-filter="All">All trips</button>
+          <button class="filter-btn" data-filter="Nature">Nature</button>
+          <button class="filter-btn" data-filter="City">City</button>
+          <button class="filter-btn" data-filter="Culture">Culture</button>
+        </div>
+        <div class="package-grid" id="packageGrid" aria-live="polite"></div>
+        <p class="cart-message" id="cartMessage" role="status"></p>
+      </div>
+    </section>
+
+    <section class="pricing-section section-pad" id="pricing">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">SIMPLE STARTING PRICES</p><h2>Plan your <em>budget</em></h2></div>
+          <p>Sample student-project prices shown for demonstration. Final costs depend on dates and inclusions.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption>Sample tour package pricing</caption>
+            <thead><tr><th>Package type</th><th>Duration</th><th>Starting price / person</th></tr></thead>
+            <tbody>
+              <tr><td>Local day trip</td><td>1 day</td><td>₹1,499</td></tr>
+              <tr><td>Weekend escape</td><td>2 days / 1 night</td><td>₹3,999</td></tr>
+              <tr><td>Extended getaway</td><td>3 days / 2 nights</td><td>₹6,499</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="discover-section section-pad" id="discover">
+      <div class="container discover-grid">
+        <div>
+          <p class="eyebrow">LET'S GET OUT THERE</p>
+          <h2>Discover Andhra<br><em>and beyond.</em></h2>
+          <p>Start with a destination on the map and imagine where your next story could take you.</p>
+          <a class="text-link" href="#contact">Ask about a trip ↗</a>
+        </div>
+        <div class="map-frame">
+          <iframe title="Map of Andhra Pradesh" src="https://www.openstreetmap.org/export/embed.html?bbox=80.0%2C13.0%2C84.0%2C18.0&amp;layer=mapnik" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">YOUR NEXT STORY STARTS HERE</p>
+          <h2>Let's plan<br><em>something good.</em></h2>
+          <p>Share a few details and we'll be ready to discuss your travel idea.</p>
+          <p class="contact-detail">Email: <a href="mailto:hello@roameratravels.example">hello@roameratravels.example</a></p>
+          <p class="social-links">
+            <a href="https://www.instagram.com/" class="external-link" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.linkedin.com/" class="external-link" target="_blank" rel="noopener">LinkedIn</a>
+          </p>
+        </div>
+        <form id="enquiryForm" novalidate>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Enter your name" required>
+          <small class="error" id="nameError"></small>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <small class="error" id="emailError"></small>
+          <label for="message">Where would you like to go?</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your travel plan..." required></textarea>
+          <small class="error" id="messageError"></small>
+          <button class="btn btn-primary" type="submit">Send enquiry <span>↗</span></button>
+          <p id="formMessage" class="form-message" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#top">ROAMERA <span>TRAVELS</span></a>
+      <p>Every Journey Has a Story.</p>
+      <p>© <span id="currentYear"></span> Roamera Travels. Student project demo.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
